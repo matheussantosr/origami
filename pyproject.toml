@@ -1,0 +1,20 @@
+[project]
+name = "origami"
+version = "0.0.1"
+description = "Study address reliability and content filtering in WildChat."
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["certifi", "duckdb>=1.4", "numpy>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
