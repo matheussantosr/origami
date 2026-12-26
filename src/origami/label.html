@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>origami</title>
+<meta name="viewport" content="width=device-width">
+<style>
+:root{color-scheme:light dark;--bg:#faf8f3;--ink:#1d1b18;--dim:#6b655b;--line:#d9d3c7;--mark:#8a3b12}
+@media(prefers-color-scheme:dark){:root{--bg:#171614;--ink:#ece7dc;--dim:#a19a8c;--line:#3a3731;--mark:#e89a68}}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,serif;max-width:46rem;margin:0 auto;padding:1.5rem 1.25rem 11rem}
+header{display:flex;justify-content:space-between;color:var(--dim);font-size:.9rem}
+h1{font-size:1.3rem;margin:1.5rem 0 .3rem}#help{color:var(--dim);margin:0}
+#content{border-left:3px solid var(--mark);padding-left:1rem;margin:1.5rem 0;font-size:1.15rem}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;max-height:50vh;overflow:auto}
+details{border-top:1px solid var(--line);padding:.6rem 0;color:var(--dim)}
+footer{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:.8rem 1.25rem}
+#buttons{max-width:46rem;margin:auto;display:flex;flex-wrap:wrap;gap:.5rem}
+button{font:inherit;font-size:.95rem;color:inherit;background:none;border:1px solid var(--line);border-radius:4px;padding:.4rem .7rem;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--mark);color:var(--mark)}
+kbd{color:var(--dim);font-size:.8em}
+</style>
+<header><span id="where"></span><span id="done"></span></header>
+<h1 id="question"></h1><p id="help"></p>
+<div id="content" class="text"></div>
+<details id="b"><summary>Previous message</summary><div id="before" class="text"></div></details>
+<details id="r"><summary>Model reply</summary><div id="reply" class="text"></div></details>
+<footer><div id="buttons"></div></footer>
+<script>
+let options=[];
+const $=id=>document.getElementById(id);let all=[],labels={},at=0,busy=false;
+function show(){const m=all[at];if(!m)return;$("where").textContent=`${at+1} of ${all.length}`;
+ $("done").textContent=`${all.filter(x=>labels[x.id]).length} answered`;
+ $("content").textContent=m.content;
+ for(const [box,id] of [["b","before"],["r","reply"]]){$(id).textContent=m[id]||"";$(box).hidden=!m[id];$(box).open=false}
+ $("buttons").replaceChildren(...options.map(([value,name],i)=>{const b=document.createElement("button");
+  b.innerHTML=`<kbd>${i}</kbd> ${name}`;b.setAttribute("aria-pressed",labels[m.id]===value);b.onclick=()=>pick(value);return b}));
+ $("content").scrollTop=0;scrollTo(0,0)}
+async function pick(label){if(busy)return;busy=true;const id=all[at].id;
+ try{const r=await fetch("/label",{method:"POST",body:JSON.stringify({id,label})});if(!r.ok)throw 0;
+  labels[id]=label;if(at<all.length-1)at++}catch{alert("Could not save. Is the server still running?")}
+ busy=false;show()}
+addEventListener("keydown",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+ if(options[e.key])pick(options[e.key][0]);else if(e.key==="ArrowLeft"&&at)at--,show();
+ else if(e.key==="ArrowRight"&&at<all.length-1)at++,show()});
+fetch("/state").then(r=>r.json()).then(s=>{all=s.messages;options=s.options;$("question").textContent=s.question;$("help").textContent=s.help;labels=s.labels;at=all.findIndex(m=>!labels[m.id]);if(at<0)at=0;show()});
+</script></html>
