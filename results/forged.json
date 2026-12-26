@@ -1,0 +1,284 @@
+{
+  "conversations": 3199860,
+  "addresses": 1833730,
+  "signature": {
+    "conversations": 1533510,
+    "addresses": 1533089,
+    "share_of_conversations": 0.479242841874332,
+    "share_of_addresses": 0.8360494729322201,
+    "single_turn": 0.999990870617081,
+    "in_template": 0.7168071939537402
+  },
+  "repeats": {
+    "requests": 1531554,
+    "addresses_used_twice": 270,
+    "addresses_used_more": 1,
+    "expected_pairs": 273.07031249650754,
+    "expected_if_random": 272.9729551021228,
+    "busiest_address": 25,
+    "pool": 4343807635.855556,
+    "pool_low": 3855412905.7270393,
+    "pool_high": 4912363622.15756,
+    "all_addresses": 4294967296
+  },
+  "nowhere": {
+    "expected_if_random": 0.13800048828125,
+    "signature": 0.13805128647112672,
+    "rest": 0.0022562602675985453,
+    "most_real_visitors": 0.0030036219861473814
+  },
+  "months": [
+    {
+      "month": "2023-04-01",
+      "signature": 0,
+      "rest": 45806,
+      "signature_addresses": 0,
+      "rest_addresses": 11613
+    },
+    {
+      "month": "2023-05-01",
+      "signature": 0,
+      "rest": 96009,
+      "signature_addresses": 0,
+      "rest_addresses": 24799
+    },
+    {
+      "month": "2023-06-01",
+      "signature": 0,
+      "rest": 92618,
+      "signature_addresses": 0,
+      "rest_addresses": 22645
+    },
+    {
+      "month": "2023-07-01",
+      "signature": 0,
+      "rest": 71121,
+      "signature_addresses": 0,
+      "rest_addresses": 19144
+    },
+    {
+      "month": "2023-08-01",
+      "signature": 0,
+      "rest": 54885,
+      "signature_addresses": 0,
+      "rest_addresses": 16801
+    },
+    {
+      "month": "2023-09-01",
+      "signature": 0,
+      "rest": 45658,
+      "signature_addresses": 0,
+      "rest_addresses": 15519
+    },
+    {
+      "month": "2023-10-01",
+      "signature": 0,
+      "rest": 58961,
+      "signature_addresses": 0,
+      "rest_addresses": 15402
+    },
+    {
+      "month": "2023-11-01",
+      "signature": 0,
+      "rest": 71689,
+      "signature_addresses": 0,
+      "rest_addresses": 24095
+    },
+    {
+      "month": "2023-12-01",
+      "signature": 0,
+      "rest": 54369,
+      "signature_addresses": 0,
+      "rest_addresses": 14606
+    },
+    {
+      "month": "2024-01-01",
+      "signature": 0,
+      "rest": 28656,
+      "signature_addresses": 0,
+      "rest_addresses": 6919
+    },
+    {
+      "month": "2024-02-01",
+      "signature": 0,
+      "rest": 37275,
+      "signature_addresses": 0,
+      "rest_addresses": 7752
+    },
+    {
+      "month": "2024-03-01",
+      "signature": 0,
+      "rest": 61851,
+      "signature_addresses": 0,
+      "rest_addresses": 13507
+    },
+    {
+      "month": "2024-04-01",
+      "signature": 0,
+      "rest": 60623,
+      "signature_addresses": 0,
+      "rest_addresses": 14178
+    },
+    {
+      "month": "2024-05-01",
+      "signature": 0,
+      "rest": 68780,
+      "signature_addresses": 0,
+      "rest_addresses": 15285
+    },
+    {
+      "month": "2024-06-01",
+      "signature": 0,
+      "rest": 77216,
+      "signature_addresses": 0,
+      "rest_addresses": 12225
+    },
+    {
+      "month": "2024-07-01",
+      "signature": 0,
+      "rest": 53906,
+      "signature_addresses": 0,
+      "rest_addresses": 10884
+    },
+    {
+      "month": "2024-08-01",
+      "signature": 1,
+      "rest": 53698,
+      "signature_addresses": 1,
+      "rest_addresses": 11213
+    },
+    {
+      "month": "2024-09-01",
+      "signature": 1955,
+      "rest": 106694,
+      "signature_addresses": 1829,
+      "rest_addresses": 25823
+    },
+    {
+      "month": "2024-10-01",
+      "signature": 322362,
+      "rest": 121329,
+      "signature_addresses": 322326,
+      "rest_addresses": 22375
+    },
+    {
+      "month": "2024-11-01",
+      "signature": 323457,
+      "rest": 106265,
+      "signature_addresses": 323444,
+      "rest_addresses": 18564
+    },
+    {
+      "month": "2024-12-01",
+      "signature": 41381,
+      "rest": 96380,
+      "signature_addresses": 41380,
+      "rest_addresses": 9959
+    },
+    {
+      "month": "2025-01-01",
+      "signature": 41581,
+      "rest": 33236,
+      "signature_addresses": 41581,
+      "rest_addresses": 3750
+    },
+    {
+      "month": "2025-02-01",
+      "signature": 175811,
+      "rest": 59996,
+      "signature_addresses": 175806,
+      "rest_addresses": 5487
+    },
+    {
+      "month": "2025-03-01",
+      "signature": 39916,
+      "rest": 27523,
+      "signature_addresses": 39915,
+      "rest_addresses": 5707
+    },
+    {
+      "month": "2025-04-01",
+      "signature": 221960,
+      "rest": 23699,
+      "signature_addresses": 221951,
+      "rest_addresses": 5892
+    },
+    {
+      "month": "2025-05-01",
+      "signature": 268853,
+      "rest": 27431,
+      "signature_addresses": 268847,
+      "rest_addresses": 5216
+    },
+    {
+      "month": "2025-06-01",
+      "signature": 67705,
+      "rest": 11853,
+      "signature_addresses": 67704,
+      "rest_addresses": 3252
+    },
+    {
+      "month": "2025-07-01",
+      "signature": 28528,
+      "rest": 18823,
+      "signature_addresses": 28528,
+      "rest_addresses": 3794
+    }
+  ],
+  "rules": [
+    {
+      "rule": "5+ from one address in a day",
+      "client": 5.876384378219769e-06,
+      "browsers": 0.2500976872092423
+    },
+    {
+      "rule": "10+ from one address in a day",
+      "client": 1.3058631951599487e-06,
+      "browsers": 0.14837028244505554
+    },
+    {
+      "rule": "20+ from one address in a day",
+      "client": 0.0,
+      "browsers": 0.0815669765624424
+    },
+    {
+      "rule": "50+ from one address in a day",
+      "client": 0.0,
+      "browsers": 0.030080287827067835
+    },
+    {
+      "rule": "text already seen from 5+ addresses in a day",
+      "client": 0.7158846504922451,
+      "browsers": 0.01302373246238121
+    },
+    {
+      "rule": "text already seen from 10+ addresses in a day",
+      "client": 0.6947675367633136,
+      "browsers": 0.011103165065579452
+    },
+    {
+      "rule": "text already seen from 20+ addresses in a day",
+      "client": 0.67361320593332,
+      "browsers": 0.010019389989457153
+    },
+    {
+      "rule": "text already seen from 50+ addresses in a day",
+      "client": 0.6452152519597741,
+      "browsers": 0.008832398239418449
+    },
+    {
+      "rule": "address in no country",
+      "client": 0.13805128647112672,
+      "browsers": 0.003133363315319566
+    },
+    {
+      "rule": "the two headers together",
+      "client": 1.0,
+      "browsers": 0.0
+    }
+  ],
+  "source": {
+    "dataset": "allenai/WildChat-4.8M",
+    "revision": "c827c6df8fcf008219ffaffa4d1dd77491099367"
+  }
+}
