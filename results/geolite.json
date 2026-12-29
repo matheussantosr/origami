@@ -1,0 +1,1081 @@
+{
+  "conversations": 1531554,
+  "no_country": 0.13805128647112672,
+  "conversations_by_file": {
+    "2024-09-20": 152762,
+    "2024-10-22": 500342,
+    "2024-12-06": 279084,
+    "2025-03-11": 20003,
+    "2025-04-11": 486042,
+    "2025-06-10": 93317,
+    "2025-07-30": 4
+  },
+  "no_country_by_file": {
+    "2024-09-20": 0.14161543501541018,
+    "2024-10-22": 0.14158190903253853,
+    "2024-12-06": 0.1415549844969064,
+    "2025-03-11": 0.14152650418691337,
+    "2025-04-11": 0.1415183893404901,
+    "2025-06-10": 0.14160827966406941,
+    "2025-07-30": 0.14165458199568093
+  },
+  "generators": [
+    {
+      "generator": "0-255, 0-255",
+      "no_country": 0.14156107196555812,
+      "no_country_p": 1.232789452683171e-35,
+      "all": {
+        "chi_square": 406.00318334202933,
+        "freedom": 220,
+        "p": 3.9893177495197754e-13
+      },
+      "with_a_country": {
+        "chi_square": 249.72907187228392,
+        "freedom": 219,
+        "p": 0.07544842019242565
+      },
+      "distance": 0.004887415446342068,
+      "real_by_missing_country": 0.028486510865587334,
+      "real_best_fit": 0.0,
+      "real_upper_bound": 0.00029
+    },
+    {
+      "generator": "1-255, 0-255",
+      "no_country": 0.1381946447967956,
+      "no_country_p": 0.607189300542893,
+      "all": {
+        "chi_square": 250.0349016224284,
+        "freedom": 220,
+        "p": 0.08030652349146697
+      },
+      "with_a_country": {
+        "chi_square": 249.7290718722837,
+        "freedom": 219,
+        "p": 0.0754484201924276
+      },
+      "distance": 0.0022265456909022806,
+      "real_by_missing_country": 0.004427600529346742,
+      "real_best_fit": 0.0,
+      "real_upper_bound": 0.00015
+    },
+    {
+      "generator": "1-255, 1-255",
+      "no_country": 0.13818766537329547,
+      "no_country_p": 0.6247910787430415,
+      "all": {
+        "chi_square": 257.38411154717477,
+        "freedom": 220,
+        "p": 0.04256922565512832
+      },
+      "with_a_country": {
+        "chi_square": 257.1042347363138,
+        "freedom": 219,
+        "p": 0.03953512205750746
+      },
+      "distance": 0.0023296340655749852,
+      "real_by_missing_country": 0.0043764826776953505,
+      "real_best_fit": 0.0,
+      "real_upper_bound": 0.00016
+    },
+    {
+      "generator": "0-254, 0-254",
+      "no_country": 0.1381916751103119,
+      "no_country_p": 0.6146515980013034,
+      "all": {
+        "chi_square": 235.24470440972152,
+        "freedom": 219,
+        "p": 0.21487535424160908
+      },
+      "with_a_country": {
+        "chi_square": 234.9529739112348,
+        "freedom": 218,
+        "p": 0.20507026883190574
+      },
+      "distance": 0.002305300335528499,
+      "real_by_missing_country": 0.004405850951419103,
+      "real_best_fit": 0.0,
+      "real_upper_bound": 0.0002
+    },
+    {
+      "generator": "1-254, 0-255",
+      "no_country": 0.13480171032749164,
+      "no_country_p": 5.20726530519069e-32,
+      "all": {
+        "chi_square": 387.4586236647183,
+        "freedom": 220,
+        "p": 2.6062593153003823e-11
+      },
+      "with_a_country": {
+        "chi_square": 249.72907187228333,
+        "freedom": 219,
+        "p": 0.0754484201924296
+      },
+      "distance": 0.004667868309808535,
+      "real_by_missing_country": 0.0,
+      "real_best_fit": 0.0,
+      "real_upper_bound": 0.0001
+    },
+    {
+      "generator": "1-254, 1-254",
+      "no_country": 0.13479173584985393,
+      "no_country_p": 3.3748635224193577e-32,
+      "all": {
+        "chi_square": 386.79137217655654,
+        "freedom": 219,
+        "p": 2.262957706941266e-11
+      },
+      "with_a_country": {
+        "chi_square": 248.19762517858967,
+        "freedom": 218,
+        "p": 0.07837857262726755
+      },
+      "distance": 0.004900690403768971,
+      "real_by_missing_country": 0.0,
+      "real_best_fit": 0.0,
+      "real_upper_bound": 0.00012
+    },
+    {
+      "generator": "1-223, 0-255",
+      "no_country": 0.01452750862413846,
+      "no_country_p": 0.0,
+      "all": {
+        "chi_square": 1632510.6793454594,
+        "freedom": 222,
+        "p": 0.0
+      },
+      "with_a_country": {
+        "chi_square": 249.72907187228398,
+        "freedom": 219,
+        "p": 0.07544842019242565
+      },
+      "distance": 0.12356962948587207,
+      "real_by_missing_country": 0.0,
+      "real_best_fit": 0.0,
+      "real_upper_bound": 2e-05
+    }
+  ],
+  "distance_from_other_addresses": 0.4969017348295855,
+  "example": "1-255, 0-255",
+  "top": [
+    {
+      "country": "United States",
+      "observed": 547756,
+      "expected": 547719.1926723302,
+      "others_share": 0.14012629933185944
+    },
+    {
+      "country": "(no country)",
+      "observed": 211433,
+      "expected": 211652.5610171115,
+      "others_share": 0.01120082082351073
+    },
+    {
+      "country": "China",
+      "observed": 123514,
+      "expected": 123389.83285601373,
+      "others_share": 0.011164176916781688
+    },
+    {
+      "country": "Japan",
+      "observed": 71926,
+      "expected": 71171.04997610112,
+      "others_share": 0.01730813861168452
+    },
+    {
+      "country": "United Kingdom",
+      "observed": 47514,
+      "expected": 47212.65666817591,
+      "others_share": 0.022816939256617277
+    },
+    {
+      "country": "Germany",
+      "observed": 46864,
+      "expected": 47067.327570122136,
+      "others_share": 0.040809097460577266
+    },
+    {
+      "country": "South Korea",
+      "observed": 41546,
+      "expected": 41462.913833132676,
+      "others_share": 0.010333581697590053
+    },
+    {
+      "country": "Brazil",
+      "observed": 32228,
+      "expected": 32500.23688836635,
+      "others_share": 0.023757466195996044
+    },
+    {
+      "country": "France",
+      "observed": 29847,
+      "expected": 29580.72670856971,
+      "others_share": 0.023952900365217605
+    },
+    {
+      "country": "India",
+      "observed": 17030,
+      "expected": 17095.208395332913,
+      "others_share": 0.07641476016563045
+    },
+    {
+      "country": "Russia",
+      "observed": 16127,
+      "expected": 16148.614000440579,
+      "others_share": 0.16953914179970442
+    },
+    {
+      "country": "Australia",
+      "observed": 18926,
+      "expected": 18924.310298112323,
+      "others_share": 0.009808352367807107
+    }
+  ],
+  "countries": [
+    {
+      "country": "United States",
+      "observed": 0.3576472001640164,
+      "expected": 0.3576231674967583,
+      "others": 0.14012629933185944
+    },
+    {
+      "country": "(no country)",
+      "observed": 0.13805128647112672,
+      "expected": 0.1381946447967956,
+      "others": 0.01120082082351073
+    },
+    {
+      "country": "China",
+      "observed": 0.08064619334349295,
+      "expected": 0.08056512069180305,
+      "others": 0.011164176916781688
+    },
+    {
+      "country": "Japan",
+      "observed": 0.046962758087537235,
+      "expected": 0.04646982736233989,
+      "others": 0.01730813861168452
+    },
+    {
+      "country": "United Kingdom",
+      "observed": 0.0310233919274149,
+      "expected": 0.030826635344346924,
+      "others": 0.022816939256617277
+    },
+    {
+      "country": "Germany",
+      "observed": 0.030598986388987916,
+      "expected": 0.030731745384179818,
+      "others": 0.040809097460577266
+    },
+    {
+      "country": "South Korea",
+      "observed": 0.027126696153057614,
+      "expected": 0.027072446569388134,
+      "others": 0.010333581697590053
+    },
+    {
+      "country": "Brazil",
+      "observed": 0.021042679526807412,
+      "expected": 0.021220431593248656,
+      "others": 0.023757466195996044
+    },
+    {
+      "country": "France",
+      "observed": 0.019488049392969494,
+      "expected": 0.019314191147403036,
+      "others": 0.023952900365217605
+    },
+    {
+      "country": "Canada",
+      "observed": 0.016738554435560223,
+      "expected": 0.01680055880141702,
+      "others": 0.01171383551771733
+    },
+    {
+      "country": "Italy",
+      "observed": 0.013388362408377373,
+      "expected": 0.013495697329056365,
+      "others": 0.014559845607006315
+    },
+    {
+      "country": "The Netherlands",
+      "observed": 0.012341713057456676,
+      "expected": 0.012445030088584635,
+      "others": 0.01656304584152732
+    },
+    {
+      "country": "Australia",
+      "observed": 0.012357383415798595,
+      "expected": 0.012356280156045639,
+      "others": 0.009808352367807107
+    },
+    {
+      "country": "India",
+      "observed": 0.011119425106786963,
+      "expected": 0.011162001728527307,
+      "others": 0.07641476016563045
+    },
+    {
+      "country": "Russia",
+      "observed": 0.010529827874172245,
+      "expected": 0.010543940338010007,
+      "others": 0.16953914179970442
+    },
+    {
+      "country": "Taiwan",
+      "observed": 0.008582132918591183,
+      "expected": 0.008600991633019618,
+      "others": 0.0073409959813848956
+    },
+    {
+      "country": "Spain",
+      "observed": 0.008311819237193074,
+      "expected": 0.008292098392804953,
+      "others": 0.01811430455972346
+    },
+    {
+      "country": "Sweden",
+      "observed": 0.007142418745927339,
+      "expected": 0.007086251246996915,
+      "others": 0.004494985892095909
+    },
+    {
+      "country": "Mexico",
+      "observed": 0.007086919560133041,
+      "expected": 0.007070495133183827,
+      "others": 0.008037230209236707
+    },
+    {
+      "country": "South Africa",
+      "observed": 0.006567186008459382,
+      "expected": 0.0066136011070692,
+      "others": 0.002565073471032992
+    },
+    {
+      "country": "Singapore",
+      "observed": 0.0063752241187708695,
+      "expected": 0.006365637393296603,
+      "others": 0.00797615703135497
+    },
+    {
+      "country": "Switzerland",
+      "observed": 0.006151268580800938,
+      "expected": 0.006037183295969582,
+      "others": 0.0037865370286677496
+    },
+    {
+      "country": "Egypt",
+      "observed": 0.005807826560473872,
+      "expected": 0.005657722679525292,
+      "others": 0.011970342864820628
+    },
+    {
+      "country": "Poland",
+      "observed": 0.004876093170727248,
+      "expected": 0.0048640231964061755,
+      "others": 0.012654362457096092
+    },
+    {
+      "country": "Indonesia",
+      "observed": 0.004769665320321712,
+      "expected": 0.00477343107123758,
+      "others": 0.013558245489745813
+    },
+    {
+      "country": "Hong Kong",
+      "observed": 0.004699801639380655,
+      "expected": 0.00470129977955426,
+      "others": 0.014474343157971883
+    },
+    {
+      "country": "Argentina",
+      "observed": 0.0045946796521702795,
+      "expected": 0.004576589892061586,
+      "others": 0.009564059656280155
+    },
+    {
+      "country": "Ireland",
+      "observed": 0.004202920693622295,
+      "expected": 0.004305250441737905,
+      "others": 0.0012703220999401483
+    },
+    {
+      "country": "Colombia",
+      "observed": 0.00404882883659342,
+      "expected": 0.004129202840521781,
+      "others": 0.0068768398294836875
+    },
+    {
+      "country": "Türkiye",
+      "observed": 0.004005735351153143,
+      "expected": 0.003993888916711856,
+      "others": 0.01675848001074888
+    },
+    {
+      "country": "Vietnam",
+      "observed": 0.003967212386895924,
+      "expected": 0.0038820079848645383,
+      "others": 0.010089288986063101
+    },
+    {
+      "country": "Norway",
+      "observed": 0.003785697402768691,
+      "expected": 0.003793811676281143,
+      "others": 0.0026017173777620347
+    },
+    {
+      "country": "Finland",
+      "observed": 0.0034442141772343645,
+      "expected": 0.0034317307542737667,
+      "others": 0.003774322393091402
+    },
+    {
+      "country": "Belgium",
+      "observed": 0.0031934884437636543,
+      "expected": 0.003271529449026175,
+      "others": 0.0021619904970135214
+    },
+    {
+      "country": "Denmark",
+      "observed": 0.0029434156418905242,
+      "expected": 0.0030080645182696568,
+      "others": 0.0015024001758907524
+    },
+    {
+      "country": "Morocco",
+      "observed": 0.0028644109185833474,
+      "expected": 0.0028736200832777683,
+      "others": 0.00828152292076366
+    },
+    {
+      "country": "Austria",
+      "observed": 0.0027383951202504123,
+      "expected": 0.002673277118171945,
+      "others": 0.0031758052498503707
+    },
+    {
+      "country": "Iran",
+      "observed": 0.002645025901796476,
+      "expected": 0.002651103677105983,
+      "others": 0.05371996726477665
+    },
+    {
+      "country": "Saudi Arabia",
+      "observed": 0.0025523096149401197,
+      "expected": 0.0025959258110389584,
+      "others": 0.002565073471032992
+    },
+    {
+      "country": "Chile",
+      "observed": 0.0024269467482047648,
+      "expected": 0.0024735336645970224,
+      "others": 0.0029803710806288095
+    },
+    {
+      "country": "Ukraine",
+      "observed": 0.0022754666175662107,
+      "expected": 0.002319898640479982,
+      "others": 0.0073409959813848956
+    },
+    {
+      "country": "Thailand",
+      "observed": 0.0023015838814694095,
+      "expected": 0.0023075525591576395,
+      "others": 0.003493385774835408
+    },
+    {
+      "country": "Israel",
+      "observed": 0.0020253938156930803,
+      "expected": 0.0020558252384182845,
+      "others": 0.0029559418094761143
+    },
+    {
+      "country": "Czechia",
+      "observed": 0.0020247408840955005,
+      "expected": 0.0020386288160223255,
+      "others": 0.002064273412402741
+    },
+    {
+      "country": "Tunisia",
+      "observed": 0.0018523669423343872,
+      "expected": 0.0018419363305766658,
+      "others": 0.002870439360441681
+    },
+    {
+      "country": "Romania",
+      "observed": 0.0017668329030514104,
+      "expected": 0.0017760607999400143,
+      "others": 0.0045194151632486045
+    },
+    {
+      "country": "Malaysia",
+      "observed": 0.0017433273655385315,
+      "expected": 0.001733083561126431,
+      "others": 0.003200234521003066
+    },
+    {
+      "country": "Venezuela",
+      "observed": 0.001676075410987794,
+      "expected": 0.0017237858237678263,
+      "others": 0.0048003517815045985
+    },
+    {
+      "country": "New Zealand",
+      "observed": 0.0016434288311087954,
+      "expected": 0.0016609386951941761,
+      "others": 0.001453541633585362
+    },
+    {
+      "country": "Portugal",
+      "observed": 0.001575523944960478,
+      "expected": 0.0016120657586279738,
+      "others": 0.0017589075229940514
+    },
+    {
+      "country": "Philippines",
+      "observed": 0.0015298187331298798,
+      "expected": 0.0015296918750689614,
+      "others": 0.006131747059326485
+    },
+    {
+      "country": "Kenya",
+      "observed": 0.0014599550521888227,
+      "expected": 0.001480513922033312,
+      "others": 0.0023085661239296926
+    },
+    {
+      "country": "Pakistan",
+      "observed": 0.0014410200358590034,
+      "expected": 0.0014047367061151095,
+      "others": 0.007890654582320536
+    },
+    {
+      "country": "Hungary",
+      "observed": 0.0014534257362130228,
+      "expected": 0.0013903184523284897,
+      "others": 0.00459270297670669
+    },
+    {
+      "country": "Greece",
+      "observed": 0.0014103322507727446,
+      "expected": 0.0013787264232908774,
+      "others": 0.0014901855403144048
+    },
+    {
+      "country": "United Arab Emirates",
+      "observed": 0.0012425288301946911,
+      "expected": 0.0012732024356444968,
+      "others": 0.001978770963368308
+    },
+    {
+      "country": "Algeria",
+      "observed": 0.0011008426735198368,
+      "expected": 0.00111997109182825,
+      "others": 0.00923426449571877
+    },
+    {
+      "country": "Bulgaria",
+      "observed": 0.000990497233528821,
+      "expected": 0.0009992465094237398,
+      "others": 0.001771122158570399
+    },
+    {
+      "country": "Peru",
+      "observed": 0.0008716636827692658,
+      "expected": 0.000834039731591515,
+      "others": 0.0045438444344013
+    },
+    {
+      "country": "Kazakhstan",
+      "observed": 0.0007769886011201694,
+      "expected": 0.0007968374494739911,
+      "others": 0.0035056004104117556
+    },
+    {
+      "country": "Nigeria",
+      "observed": 0.0007541359952048703,
+      "expected": 0.0007457799875856097,
+      "others": 0.0021497758614371742
+    },
+    {
+      "country": "Croatia",
+      "observed": 0.000686231109056553,
+      "expected": 0.0006975920668189633,
+      "others": 0.001539044082619795
+    },
+    {
+      "country": "Lithuania",
+      "observed": 0.0006725195455073735,
+      "expected": 0.0006664072975104971,
+      "others": 0.0018932685143338748
+    },
+    {
+      "country": "Ecuador",
+      "observed": 0.0006242026072864554,
+      "expected": 0.0006625478095663635,
+      "others": 0.0016367611672305758
+    },
+    {
+      "country": "Slovakia",
+      "observed": 0.0006496669395920744,
+      "expected": 0.0006593156916207569,
+      "others": 0.0007939513124625927
+    },
+    {
+      "country": "Mauritius",
+      "observed": 0.0006424846920186948,
+      "expected": 0.0006453614858354167,
+      "others": 0.0009527415749551112
+    },
+    {
+      "country": "Slovenia",
+      "observed": 0.0006679490243243138,
+      "expected": 0.0006211912879854644,
+      "others": 0.00021986344037425642
+    },
+    {
+      "country": "Uruguay",
+      "observed": 0.0005458508155768585,
+      "expected": 0.0005783747180628343,
+      "others": 0.0023696393018114307
+    },
+    {
+      "country": "Serbia",
+      "observed": 0.0005791503270534372,
+      "expected": 0.0005434325099027348,
+      "others": 0.0006595903211227693
+    },
+    {
+      "country": "Costa Rica",
+      "observed": 0.00050993957770996,
+      "expected": 0.000539957251418173,
+      "others": 0.0003664390672904274
+    },
+    {
+      "country": "Ghana",
+      "observed": 0.0005053690565269001,
+      "expected": 0.0005190625973747171,
+      "others": 0.0017344782518413564
+    },
+    {
+      "country": "Latvia",
+      "observed": 0.0004812105874164411,
+      "expected": 0.0004936677223080199,
+      "others": 0.0008305952191916354
+    },
+    {
+      "country": "Bangladesh",
+      "observed": 0.0004883928349898208,
+      "expected": 0.0004694110952663646,
+      "others": 0.0037621077575150544
+    },
+    {
+      "country": "Kuwait",
+      "observed": 0.0004446464179519625,
+      "expected": 0.00045025306204974047,
+      "others": 0.00039086833844312254
+    },
+    {
+      "country": "Dominican Republic",
+      "observed": 0.00042897605961004316,
+      "expected": 0.0004438375546305102,
+      "others": 0.0007450927701572024
+    },
+    {
+      "country": "Sudan",
+      "observed": 0.0004400758967689027,
+      "expected": 0.00044261903563004405,
+      "others": 7.328781345808548e-05
+    },
+    {
+      "country": "Belarus",
+      "observed": 0.00042375260682940335,
+      "expected": 0.00044041356498894887,
+      "others": 0.011408469628308639
+    },
+    {
+      "country": "Ivory Coast",
+      "observed": 0.0004172232908536036,
+      "expected": 0.00042177636470486696,
+      "others": 9.771708461078063e-05
+    },
+    {
+      "country": "Panama",
+      "observed": 0.0003956765481334644,
+      "expected": 0.0004137299034783692,
+      "others": 0.00017100489806886612
+    },
+    {
+      "country": "Zambia",
+      "observed": 0.00035976531026656587,
+      "expected": 0.0003860972034186329,
+      "others": 0.0001832195336452137
+    },
+    {
+      "country": "Estonia",
+      "observed": 0.00038588257416976484,
+      "expected": 0.0003706436813889125,
+      "others": 0.0007084488634281596
+    },
+    {
+      "country": "Luxembourg",
+      "observed": 0.00036760048943752555,
+      "expected": 0.0003665059675566734,
+      "others": 0.0010382440239895443
+    },
+    {
+      "country": "Uganda",
+      "observed": 0.0003375656359488467,
+      "expected": 0.0003433543900068943,
+      "others": 0.00014657562691617097
+    },
+    {
+      "country": "Moldova",
+      "observed": 0.0003447478835222264,
+      "expected": 0.0003123673635790866,
+      "others": 0.0010260293884131967
+    },
+    {
+      "country": "Puerto Rico",
+      "observed": 0.00031144837204564774,
+      "expected": 0.0003069487137676631,
+      "others": 0.00010993172018712821
+    },
+    {
+      "country": "Syria",
+      "observed": 0.0003010014664843682,
+      "expected": 0.0003040777701070838,
+      "others": 0.0013924684557036241
+    },
+    {
+      "country": "Qatar",
+      "observed": 0.0002846781765448688,
+      "expected": 0.0003027269366653634,
+      "others": 0.0002442927115269516
+    },
+    {
+      "country": "Angola",
+      "observed": 0.0002970838768988883,
+      "expected": 0.0003022836971738102,
+      "others": 0.0003664390672904274
+    },
+    {
+      "country": "Georgia",
+      "observed": 0.00030622491926500793,
+      "expected": 0.0003013149699222273,
+      "others": 0.0005374439653592936
+    },
+    {
+      "country": "Paraguay",
+      "observed": 0.0002827193817521289,
+      "expected": 0.00028732615464170105,
+      "others": 0.0007817366768862451
+    },
+    {
+      "country": "Bolivia",
+      "observed": 0.00028402524494728883,
+      "expected": 0.0002806559780101328,
+      "others": 0.00039086833844312254
+    },
+    {
+      "country": "Cyprus",
+      "observed": 0.00025399039145861,
+      "expected": 0.0002690618627694256,
+      "others": 0.0008672391259206782
+    },
+    {
+      "country": "Tanzania",
+      "observed": 0.0002696607498005294,
+      "expected": 0.00026225751897394575,
+      "others": 0.00040308297401947014
+    },
+    {
+      "country": "Oman",
+      "observed": 0.0002135086324086516,
+      "expected": 0.0002526379928189184,
+      "others": 0.0002565073471032992
+    },
+    {
+      "country": "Seychelles",
+      "observed": 0.00022852605915299102,
+      "expected": 0.00023018652469017248,
+      "others": 0.00034200979613773223
+    },
+    {
+      "country": "Iceland",
+      "observed": 0.00022591433276267112,
+      "expected": 0.00021503141735193106,
+      "others": 0.00015879026249251854
+    },
+    {
+      "country": "Palestine",
+      "observed": 0.0001854325737127127,
+      "expected": 0.00019681003489154585,
+      "others": 0.00023207807595060402
+    },
+    {
+      "country": "Bahrain",
+      "observed": 0.00018216791572481282,
+      "expected": 0.00019605006401738628,
+      "others": 0.00040308297401947014
+    },
+    {
+      "country": "Iraq",
+      "observed": 0.0001932677528836724,
+      "expected": 0.0001951607035872863,
+      "others": 0.0026872198267964675
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "observed": 0.00019522654767641234,
+      "expected": 0.00019068097378325912,
+      "others": 0.00010993172018712821
+    },
+    {
+      "country": "Azerbaijan",
+      "observed": 0.0001632328993949936,
+      "expected": 0.0001812511817069204,
+      "others": 0.0006351610499700742
+    },
+    {
+      "country": "Réunion",
+      "observed": 0.0001730268733586932,
+      "expected": 0.00017269039371072182,
+      "others": 9.771708461078063e-05
+    },
+    {
+      "country": "North Macedonia",
+      "observed": 0.0001678034205780534,
+      "expected": 0.00016601921789659885,
+      "others": 0.0001221463557634758
+    },
+    {
+      "country": "El Salvador",
+      "observed": 0.00014625667785791424,
+      "expected": 0.0001636354158378617,
+      "others": 0.0003175805249850371
+    },
+    {
+      "country": "Malta",
+      "observed": 0.0001606211730046737,
+      "expected": 0.00016252727207045193,
+      "others": 4.885854230539032e-05
+    },
+    {
+      "country": "Jordan",
+      "observed": 0.00016453876259015353,
+      "expected": 0.00015853256286445664,
+      "others": 0.0011848196509057153
+    },
+    {
+      "country": "Guatemala",
+      "observed": 0.0001678034205780534,
+      "expected": 0.0001571252449612733,
+      "others": 0.000525229329782946
+    },
+    {
+      "country": "Armenia",
+      "observed": 0.00017172101016353324,
+      "expected": 0.00015283484071838732,
+      "others": 0.0003664390672904274
+    },
+    {
+      "country": "Cameroon",
+      "observed": 0.00014364495146759436,
+      "expected": 0.00015001327942302647,
+      "others": 0.000549658600935641
+    },
+    {
+      "country": "Nepal",
+      "observed": 0.00014364495146759436,
+      "expected": 0.00014300974100638541,
+      "others": 0.0015879026249251854
+    },
+    {
+      "country": "Sri Lanka",
+      "observed": 0.00014364495146759436,
+      "expected": 0.0001377314548763288,
+      "others": 0.0013436099133982337
+    },
+    {
+      "country": "Lebanon",
+      "observed": 0.00013711563549179462,
+      "expected": 0.00013739811567362728,
+      "others": 0.00045194151632486045
+    },
+    {
+      "country": "Madagascar",
+      "observed": 0.00013058631951599485,
+      "expected": 0.0001372833009544893,
+      "others": 0.0001832195336452137
+    },
+    {
+      "country": "Malawi",
+      "observed": 0.000126668729930515,
+      "expected": 0.00013091632245896645,
+      "others": 3.664390672904274e-05
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "observed": 0.00014821547265065417,
+      "expected": 0.00012777580245235348,
+      "others": 8.550244903443306e-05
+    },
+    {
+      "country": "Honduras",
+      "observed": 0.00010381612401521591,
+      "expected": 0.00011386575304104277,
+      "others": 0.00029315125383234193
+    },
+    {
+      "country": "Libya",
+      "observed": 8.945162886845648e-05,
+      "expected": 0.00010935493944541183,
+      "others": 0.0008305952191916354
+    },
+    {
+      "country": "Mozambique",
+      "observed": 9.989853442973607e-05,
+      "expected": 0.0001084534451171025,
+      "others": 0.0005130146942065984
+    },
+    {
+      "country": "Namibia",
+      "observed": 0.00010969250839343569,
+      "expected": 0.00010752233980608674,
+      "others": 6.10731778817379e-05
+    },
+    {
+      "country": "Cambodia",
+      "observed": 0.0001044690556127959,
+      "expected": 0.00010666849885178901,
+      "others": 0.0003664390672904274
+    },
+    {
+      "country": "Nicaragua",
+      "observed": 0.00010055146602731604,
+      "expected": 0.00010288493751779319,
+      "others": 0.0001221463557634758
+    },
+    {
+      "country": "Senegal",
+      "observed": 0.00010120439762489602,
+      "expected": 9.652203245938606e-05,
+      "others": 0.00039086833844312254
+    },
+    {
+      "country": "Gabon",
+      "observed": 9.92456028321561e-05,
+      "expected": 9.28442281908745e-05,
+      "others": 4.885854230539032e-05
+    },
+    {
+      "country": "Macao",
+      "observed": 9.598094484425623e-05,
+      "expected": 8.83679802711731e-05,
+      "others": 0.000525229329782946
+    },
+    {
+      "country": "Ethiopia",
+      "observed": 8.749283407571656e-05,
+      "expected": 8.683364201621374e-05,
+      "others": 0.00043972688074851284
+    },
+    {
+      "country": "Uzbekistan",
+      "observed": 7.11695441362172e-05,
+      "expected": 8.564779749080568e-05,
+      "others": 0.0009771708461078063
+    },
+    {
+      "country": "Togo",
+      "observed": 9.141042366119641e-05,
+      "expected": 8.363187909426529e-05,
+      "others": 8.550244903443306e-05
+    },
+    {
+      "country": "Burkina Faso",
+      "observed": 8.096351809991681e-05,
+      "expected": 8.004123969933243e-05,
+      "others": 2.442927115269516e-05
+    },
+    {
+      "country": "Albania",
+      "observed": 8.096351809991681e-05,
+      "expected": 7.686637768903758e-05,
+      "others": 0.0002442927115269516
+    },
+    {
+      "country": "Rwanda",
+      "observed": 6.986368094105725e-05,
+      "expected": 7.38487087510461e-05,
+      "others": 0.0004275122451721653
+    },
+    {
+      "country": "Kyrgyzstan",
+      "observed": 7.051661253863723e-05,
+      "expected": 6.68493848055002e-05,
+      "others": 0.0002687219826796468
+    },
+    {
+      "country": "Jamaica",
+      "observed": 7.508713372169705e-05,
+      "expected": 6.616661163537318e-05,
+      "others": 0.0018932685143338748
+    }
+  ],
+  "worst": [
+    {
+      "country": "Oman",
+      "observed": 327,
+      "expected": 386.92872845378577
+    },
+    {
+      "country": "Japan",
+      "observed": 71926,
+      "expected": 71171.04997610112
+    },
+    {
+      "country": "Djibouti",
+      "observed": 32,
+      "expected": 20.48941924829109
+    },
+    {
+      "country": "Benin",
+      "observed": 37,
+      "expected": 55.911697138057036
+    },
+    {
+      "country": "Haiti",
+      "observed": 75,
+      "expected": 56.29081846919714
+    },
+    {
+      "country": "Egypt",
+      "observed": 8895,
+      "expected": 8665.10780071768
+    },
+    {
+      "country": "Libya",
+      "observed": 137,
+      "expected": 167.48299492737826
+    },
+    {
+      "country": "Slovenia",
+      "observed": 1023,
+      "expected": 951.3880018792898
+    }
+  ],
+  "source": {
+    "mirror": "https://raw.githubusercontent.com/wp-statistics/GeoLite2-City/{}/GeoLite2-City.mmdb.gz",
+    "commits": {
+      "2024-09-20": "516f51703c2605a623cb4e948f1a294acebd8904",
+      "2024-10-22": "d310d5e0a4e99496727260fe662b1c1dd8206b38",
+      "2024-12-06": "5e85f6b52bb0f9c468a3a934ffd51857fedd690f",
+      "2025-03-11": "4fb9e597d7f5a2266bc6e7ec4444b4d65bb977b8",
+      "2025-04-11": "adcc8f793dc925c1751dea324a6d35d87ced9e04",
+      "2025-06-10": "581d942041206ff8bc8a097609a2e615b29b7160",
+      "2025-07-30": "b55075a7af719b3618b24dd35cdf9606092476da"
+    }
+  }
+}

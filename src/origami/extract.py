@@ -1,5 +1,5 @@
 """Copy from WildChat what the study needs: "raw" is all Portuguese and 3% of English, "fingerprints" is a short row
-for every conversation.
+for every conversation, and "states" adds the recorded state.
 
 The rows are filtered while they stream, so the source dataset is never stored. Each source file is saved on its own,
 and a run that stops picks up where it left off.
@@ -18,7 +18,11 @@ import duckdb
 
 REPO = "allenai/WildChat-4.8M"
 DATA = Path("data")
-QUERIES = {"raw": Path("sql/extract.sql"), "fingerprints": Path("sql/fingerprints.sql")}
+QUERIES = {
+    "raw": Path("sql/extract.sql"),
+    "fingerprints": Path("sql/fingerprints.sql"),
+    "states": Path("sql/states.sql"),
+}
 
 
 def source_files() -> tuple[str, list[str]]:

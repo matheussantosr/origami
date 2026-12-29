@@ -10,13 +10,11 @@ DATA = Path("data")
 
 
 def build(db: duckdb.DuckDBPyConnection, raw: str, traffic: str | None = None) -> None:
-    """`traffic` is the database of origami.forged. Without it, the suspect traffic stays in."""
+    """`traffic` is the database of origami.forged, which marks the suspect traffic. Without it, that traffic stays."""
     if traffic:
         db.execute(f"ATTACH IF NOT EXISTS '{traffic}' AS known (READ_ONLY)")
         db.execute("""CREATE OR REPLACE TEMP TABLE forged AS
-            SELECT parse_filename(source_file) AS file, file_row FROM known.fingerprints
-            WHERE user_agent LIKE 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)%Chrome/128.0.0.0 Safari/537.36'
-              AND accept_language = 'en-US,en;q=0.5'""")
+            SELECT parse_filename(source_file) AS file, file_row FROM known.traffic WHERE signature""")
     else:
         db.execute("CREATE OR REPLACE TEMP TABLE forged (file VARCHAR, file_row BIGINT)")
     db.execute(Path("sql/messages.sql").read_text().replace("$raw", f"'{raw}'"))

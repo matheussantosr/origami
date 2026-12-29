@@ -1,0 +1,71 @@
+{
+  "hicke_tomlinson": {
+    "published": {
+      "addresses": 1830631,
+      "conversations": 2522330,
+      "addresses_removed": 3099
+    },
+    "reproduced": {
+      "addresses": 1830631,
+      "conversations": 2522348,
+      "addresses_removed": 3099,
+      "client": 1533419,
+      "used_once": 0.9304463870654436
+    },
+    "without_group": {
+      "addresses": 297675,
+      "conversations": 988935,
+      "addresses_removed": 3097,
+      "client": 0,
+      "used_once": 0.5733870832283531
+    }
+  },
+  "ma_australia": {
+    "published": {
+      "conversations": 37845,
+      "languages": 65,
+      "English": 0.607,
+      "Persian": 0.113,
+      "Chinese": 0.057,
+      "Russian": 0.048,
+      "French": 0.043,
+      "Yoruba": 0.031
+    },
+    "reproduced": {
+      "conversations": 37080,
+      "languages": 65,
+      "English": 0.5897518878101402,
+      "Persian": 0.11388888888888889,
+      "Chinese": 0.056364617044228696,
+      "Russian": 0.04873247033441208,
+      "French": 0.04366235167206041,
+      "Yoruba": 0.03098705501618123,
+      "addresses": 21692,
+      "single_turn": 0.7774541531823085
+    },
+    "without_group": {
+      "conversations": 18139,
+      "languages": 56,
+      "English": 0.676773802304427,
+      "Persian": 0.23077347152544242,
+      "Chinese": 0.030486796405535036,
+      "Russian": 0.0037488284910965324,
+      "French": 0.0007166877997684547,
+      "Yoruba": 0.0013782457687854899,
+      "addresses": 2755,
+      "single_turn": 0.5450686366392855
+    },
+    "group_only": {
+      "conversations": 18941,
+      "languages": 57,
+      "English": 0.5064146560371681,
+      "Persian": 0.0019534343487672247,
+      "Chinese": 0.0811467187582493,
+      "Russian": 0.09181141439205956,
+      "French": 0.08478960984108548,
+      "Yoruba": 0.0593421677841719,
+      "addresses": 18939,
+      "single_turn": 1.0
+    }
+  }
+}

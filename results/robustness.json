@@ -1,0 +1,2134 @@
+{
+  "strata": [
+    {
+      "kind": "all",
+      "part": "all",
+      "conversations": 1531554,
+      "twice": 270,
+      "twice_interval": [
+        238.75025382707355,
+        304.2029713442152
+      ],
+      "twice_expected": 273.07031249650754,
+      "twice_p": 0.8841730707221234,
+      "touching": 270,
+      "touching_expected": 273.07031249650754,
+      "touching_p": 0.8841730707221234,
+      "missing": 0.13805128647112672,
+      "missing_interval": [
+        0.13750586955067834,
+        0.138598519140403
+      ],
+      "missing_p": 0.8553690692412103,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2024-10",
+      "conversations": 322362,
+      "twice": 12,
+      "twice_interval": [
+        6.193429567871647,
+        20.96303662010955
+      ],
+      "twice_expected": 12.097523627104238,
+      "twice_p": 1.0,
+      "touching": 95,
+      "touching_expected": 102.85433843848296,
+      "touching_p": 0.47312081368915443,
+      "missing": 0.13895868619750468,
+      "missing_interval": [
+        0.1377688927355227,
+        0.1401570846425966
+      ],
+      "missing_p": 0.11471062737892199,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2024-11",
+      "conversations": 323457,
+      "twice": 13,
+      "twice_interval": [
+        6.915155693264528,
+        22.23191043125238
+      ],
+      "twice_expected": 12.17984913289547,
+      "twice_p": 0.8891891072760465,
+      "touching": 107,
+      "touching_expected": 103.16248168819584,
+      "touching_p": 0.7314569552194696,
+      "missing": 0.13849445212192038,
+      "missing_interval": [
+        0.13730834460427582,
+        0.13968914651954617
+      ],
+      "missing_p": 0.41533867613242265,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2024-12",
+      "conversations": 41381,
+      "twice": 1,
+      "twice_interval": [
+        0.013070134430727017,
+        5.563856329435072
+      ],
+      "twice_expected": 0.19934328505769372,
+      "twice_p": 0.36146279523047586,
+      "touching": 14,
+      "touching_expected": 14.556809748290107,
+      "touching_p": 1.0,
+      "missing": 0.13641526304342572,
+      "missing_interval": [
+        0.13314195380793528,
+        0.1397560727003986
+      ],
+      "missing_p": 0.34980379216725854,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2025-01",
+      "conversations": 41581,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.2012748713605106,
+      "twice_p": 1.0,
+      "touching": 16,
+      "touching_expected": 14.626196656143293,
+      "touching_p": 0.7873593396450211,
+      "missing": 0.13537432962170223,
+      "missing_interval": [
+        0.1321195461878144,
+        0.1386964811599969
+      ],
+      "missing_p": 0.12050588800741133,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2025-02",
+      "conversations": 175811,
+      "twice": 5,
+      "twice_interval": [
+        1.6113098613144738,
+        11.668301569939704
+      ],
+      "twice_expected": 3.5983198217581958,
+      "twice_p": 0.586480585559819,
+      "touching": 54,
+      "touching_expected": 59.09455905854702,
+      "touching_p": 0.559442845030051,
+      "missing": 0.1364078470630393,
+      "missing_interval": [
+        0.13481141012939227,
+        0.1380201731628342
+      ],
+      "missing_p": 0.05284488283064079,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2025-03",
+      "conversations": 39916,
+      "twice": 1,
+      "twice_interval": [
+        0.013070134430727017,
+        5.563856329435072
+      ],
+      "twice_expected": 0.18547837855294347,
+      "twice_p": 0.33858640706045784,
+      "touching": 11,
+      "touching_expected": 14.048266685102135,
+      "touching_p": 0.5119785585248382,
+      "missing": 0.13961819821625412,
+      "missing_interval": [
+        0.13625270682891102,
+        0.14305305073702076
+      ],
+      "missing_p": 0.3487133360536735,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2025-04",
+      "conversations": 221960,
+      "twice": 9,
+      "twice_interval": [
+        4.10682098352216,
+        17.085943460735262
+      ],
+      "twice_expected": 5.735319531522691,
+      "twice_p": 0.2533417275338008,
+      "touching": 72,
+      "touching_expected": 73.41394528280944,
+      "touching_p": 0.9303810075693733,
+      "missing": 0.1382726617408542,
+      "missing_interval": [
+        0.136842863616714,
+        0.13971498092907975
+      ],
+      "missing_p": 0.7100545603735349,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2025-05",
+      "conversations": 268853,
+      "twice": 6,
+      "twice_interval": [
+        2.19094074068368,
+        13.05989526867776
+      ],
+      "twice_expected": 8.414693497586995,
+      "twice_p": 0.5307679146523423,
+      "touching": 85,
+      "touching_expected": 87.45626204903238,
+      "touching_p": 0.8476960360952494,
+      "missing": 0.1381721609950419,
+      "missing_interval": [
+        0.13687290495255974,
+        0.13948175709670238
+      ],
+      "missing_p": 0.7963403306523718,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2025-06",
+      "conversations": 67705,
+      "twice": 1,
+      "twice_interval": [
+        0.013070134430727017,
+        5.563856329435072
+      ],
+      "twice_expected": 0.5336361145600677,
+      "twice_p": 0.8270627581277135,
+      "touching": 29,
+      "touching_expected": 23.609457119600847,
+      "touching_p": 0.31355273971345743,
+      "missing": 0.13651872092164538,
+      "missing_interval": [
+        0.13395309823145538,
+        0.13912558932358324
+      ],
+      "missing_p": 0.26361672250669543,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "month",
+      "part": "2025-07",
+      "conversations": 28528,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.09474091418087482,
+      "twice_p": 1.0,
+      "touching": 9,
+      "touching_expected": 10.078129092231393,
+      "touching_p": 0.8963879049858191,
+      "missing": 0.13775939427930453,
+      "missing_interval": [
+        0.13380873531581047,
+        0.14180759924283923
+      ],
+      "missing_p": 0.9060146312098019,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "template",
+      "part": "inside",
+      "conversations": 1098525,
+      "twice": 146,
+      "twice_interval": [
+        123.27666250643549,
+        171.69731157819712
+      ],
+      "twice_expected": 140.48489708220586,
+      "twice_p": 0.6638301244665448,
+      "touching": 254,
+      "touching_expected": 251.2408468814101,
+      "touching_p": 0.8785407152613884,
+      "missing": 0.13804146469129058,
+      "missing_interval": [
+        0.13739767191571925,
+        0.13868778903427567
+      ],
+      "missing_p": 0.9009022161354787,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "template",
+      "part": "outside",
+      "conversations": 433029,
+      "twice": 16,
+      "twice_interval": [
+        9.139409740397806,
+        25.984635235451897
+      ],
+      "twice_expected": 21.829465615097433,
+      "twice_p": 0.2480937447037509,
+      "touching": 124,
+      "touching_expected": 132.58541541430168,
+      "touching_p": 0.48713380649148347,
+      "missing": 0.1380762027485457,
+      "missing_interval": [
+        0.13705189033429627,
+        0.13910693669172297
+      ],
+      "missing_p": 0.8851383093691237,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "model",
+      "part": "gpt-4.1-mini-2025-04-14",
+      "conversations": 563657,
+      "twice": 34,
+      "twice_interval": [
+        23.54218667936026,
+        47.51334072698605
+      ],
+      "twice_expected": 36.98615473601967,
+      "twice_p": 0.6997232605239544,
+      "touching": 171,
+      "touching_expected": 164.00968756643124,
+      "touching_p": 0.6055447901408941,
+      "missing": 0.13797752888724882,
+      "missing_interval": [
+        0.1370796444163243,
+        0.13888034804734234
+      ],
+      "missing_p": 0.9601403619518494,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "model",
+      "part": "gpt-4o-2024-08-06",
+      "conversations": 604387,
+      "twice": 36,
+      "twice_interval": [
+        25.210277434469674,
+        49.84091796121873
+      ],
+      "twice_expected": 42.52454282040708,
+      "twice_p": 0.3571650573219939,
+      "touching": 176,
+      "touching_expected": 172.99531081691384,
+      "touching_p": 0.839429289116262,
+      "missing": 0.13859993679546384,
+      "missing_interval": [
+        0.13773110463247976,
+        0.13947336318584933
+      ],
+      "missing_p": 0.1766353727698422,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "model",
+      "part": "gpt-4o-mini-2024-07-18",
+      "conversations": 363156,
+      "twice": 14,
+      "twice_interval": [
+        7.647440650744202,
+        23.491185887422752
+      ],
+      "twice_expected": 15.353075831662863,
+      "twice_p": 0.8599075578659181,
+      "touching": 109,
+      "touching_expected": 114.14561948692426,
+      "touching_p": 0.6729516093213828,
+      "missing": 0.13723028120146713,
+      "missing_interval": [
+        0.13611498454815713,
+        0.13835325280113464
+      ],
+      "missing_p": 0.1783872456550331,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Arabic",
+      "conversations": 60799,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.4303243013564497,
+      "twice_p": 1.0,
+      "touching": 19,
+      "touching_expected": 21.25014132959768,
+      "touching_p": 0.7277173203229884,
+      "missing": 0.13653185085281008,
+      "missing_interval": [
+        0.13382552539762382,
+        0.13928410505754224
+      ],
+      "missing_p": 0.2937406893317087,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Chinese",
+      "conversations": 126828,
+      "twice": 1,
+      "twice_interval": [
+        0.013070134430727017,
+        5.563856329435072
+      ],
+      "twice_expected": 1.8725654524751008,
+      "twice_p": 0.8831919169176761,
+      "touching": 29,
+      "touching_expected": 43.35334443161264,
+      "touching_p": 0.027293937867677632,
+      "missing": 0.1391885072696881,
+      "missing_interval": [
+        0.1372943928506137,
+        0.1411044788724631
+      ],
+      "missing_p": 0.21993667674895626,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "English",
+      "conversations": 781911,
+      "twice": 70,
+      "twice_interval": [
+        54.56584569361215,
+        88.44241646177892
+      ],
+      "twice_expected": 71.17446861346252,
+      "twice_p": 0.9519538876590092,
+      "touching": 209,
+      "touching_expected": 207.64910680660978,
+      "touching_p": 0.9437375289982122,
+      "missing": 0.13798117688586042,
+      "missing_interval": [
+        0.13721851126335027,
+        0.13874739975383232
+      ],
+      "missing_p": 0.9605123621411615,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "French",
+      "conversations": 128012,
+      "twice": 4,
+      "twice_interval": [
+        1.07612038957476,
+        10.240882621538747
+      ],
+      "twice_expected": 1.907691374886781,
+      "twice_p": 0.25323158760118414,
+      "touching": 39,
+      "touching_expected": 43.7404239946045,
+      "touching_p": 0.5311438886624072,
+      "missing": 0.13816673436865293,
+      "missing_interval": [
+        0.1362872315355395,
+        0.1400679535558656
+      ],
+      "missing_p": 0.8630776001978457,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Indonesian",
+      "conversations": 59769,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.41586737986654043,
+      "twice_p": 1.0,
+      "touching": 18,
+      "touching_expected": 20.897308006184176,
+      "touching_p": 0.6188183804868187,
+      "missing": 0.13768006826281182,
+      "missing_interval": [
+        0.13494093717026007,
+        0.14046577195296822
+      ],
+      "missing_p": 0.820327002613041,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Portuguese",
+      "conversations": 33046,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.12712612166069448,
+      "twice_p": 1.0,
+      "touching": 11,
+      "touching_expected": 11.656828667735681,
+      "touching_p": 1.0,
+      "missing": 0.13780790413363192,
+      "missing_interval": [
+        0.13413346823206532,
+        0.14156653996404053
+      ],
+      "missing_p": 0.9191498246227616,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Russian",
+      "conversations": 138229,
+      "twice": 3,
+      "twice_interval": [
+        0.6029511669515212,
+        8.765485920438959
+      ],
+      "twice_expected": 2.2243613158352673,
+      "twice_p": 0.7676221775653551,
+      "touching": 63,
+      "touching_expected": 47.067059327615425,
+      "touching_p": 0.030462362275806454,
+      "missing": 0.13780755123743932,
+      "missing_interval": [
+        0.13600044612780018,
+        0.13963478757631545
+      ],
+      "missing_p": 0.8352446554746007,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Spanish",
+      "conversations": 16726,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.03256629570387304,
+      "twice_p": 1.0,
+      "touching": 5,
+      "touching_expected": 5.931799370562658,
+      "touching_p": 0.913391080390447,
+      "missing": 0.14193471242377137,
+      "missing_interval": [
+        0.1367280118976036,
+        0.14730585486656225
+      ],
+      "missing_p": 0.14014926846609843,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Tagalog",
+      "conversations": 12921,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.019434294663369656,
+      "twice_p": 1.0,
+      "touching": 6,
+      "touching_expected": 4.588097020285204,
+      "touching_p": 0.6243760103654199,
+      "missing": 0.1371410881510719,
+      "missing_interval": [
+        0.13131737899493356,
+        0.1431804995709438
+      ],
+      "missing_p": 0.776995331584021,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Vietnamese",
+      "conversations": 36814,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.15776997688226402,
+      "twice_p": 1.0,
+      "touching": 16,
+      "touching_expected": 12.969825242413208,
+      "touching_p": 0.46745918813452336,
+      "missing": 0.13693160210789374,
+      "missing_interval": [
+        0.13345771034119555,
+        0.14048125950868287
+      ],
+      "missing_p": 0.552093270421059,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "Yoruba",
+      "conversations": 89371,
+      "twice": 1,
+      "twice_interval": [
+        0.013070134430727017,
+        5.563856329435072
+      ],
+      "twice_expected": 0.9298192185815424,
+      "twice_p": 1.0,
+      "touching": 34,
+      "touching_expected": 30.939206487499177,
+      "touching_p": 0.6284495355097943,
+      "missing": 0.13843416768302916,
+      "missing_interval": [
+        0.13618545802056978,
+        0.14071395972340525
+      ],
+      "missing_p": 0.7069906248402049,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "kind": "language",
+      "part": "all others",
+      "conversations": 47128,
+      "twice": 0,
+      "twice_interval": [
+        0.0,
+        3.668097492455418
+      ],
+      "twice_expected": 0.25855857599526644,
+      "twice_p": 1.0,
+      "touching": 12,
+      "touching_expected": 16.54693138692528,
+      "touching_p": 0.31878440355071025,
+      "missing": 0.13817687998641998,
+      "missing_interval": [
+        0.13509074697775983,
+        0.14132199561280342
+      ],
+      "missing_p": 0.9115959017948311,
+      "twice_p_holm": 1.0,
+      "touching_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    }
+  ],
+  "cutoffs": [
+    {
+      "start": "2024-08-01",
+      "conversations": 1533510,
+      "twice": 281,
+      "expected": 273.76825299463235,
+      "twice_p": 0.67796794515091,
+      "more": 8,
+      "missing": 0.13803105294389995,
+      "missing_p": 0.9126147477674555,
+      "twice_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "start": "2024-09-24",
+      "conversations": 1533146,
+      "twice": 270,
+      "expected": 273.63830294576474,
+      "twice_p": 0.857166446716154,
+      "more": 1,
+      "missing": 0.13805273600818188,
+      "missing_p": 0.8512130822717439,
+      "twice_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "start": "2024-10-01",
+      "conversations": 1531554,
+      "twice": 270,
+      "expected": 273.07031249650754,
+      "twice_p": 0.8841730707221234,
+      "more": 1,
+      "missing": 0.13805128647112672,
+      "missing_p": 0.8553690692412103,
+      "twice_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "start": "2024-11-01",
+      "conversations": 1209192,
+      "twice": 175,
+      "expected": 170.21597405802459,
+      "twice_p": 0.7340610757024437,
+      "more": 0,
+      "missing": 0.13780938014806582,
+      "missing_p": 0.5423239305284944,
+      "twice_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    },
+    {
+      "start": "2025-01-01",
+      "conversations": 844354,
+      "twice": 77,
+      "expected": 82.99630519025959,
+      "twice_p": 0.5540983246205812,
+      "more": 0,
+      "missing": 0.13761526563502985,
+      "missing_p": 0.3047435800634191,
+      "twice_p_holm": 1.0,
+      "missing_p_holm": 1.0
+    }
+  ],
+  "hashing": {
+    "twice": 270,
+    "twice_same_country": 269,
+    "twice_both_missing": 36,
+    "gaps": [
+      {
+        "gap": "same month",
+        "observed": 48,
+        "expected": 43.24017917457968,
+        "p": 0.5075895237745629,
+        "p_holm": 1.0
+      },
+      {
+        "gap": "different months",
+        "observed": 222,
+        "expected": 229.83013332192786,
+        "p": 0.6347447106805144,
+        "p_holm": 1.0
+      },
+      {
+        "gap": "within a day",
+        "observed": 12,
+        "expected": 5.786549251526594,
+        "p": 0.03139296373635592,
+        "p_holm": 1.0
+      },
+      {
+        "gap": "within an hour",
+        "observed": 2,
+        "expected": 0.43213087948970497,
+        "p": 0.14073776400730376,
+        "p_holm": 1.0
+      }
+    ],
+    "shared_with_outside": {
+      "outside": 300772,
+      "shared": 107,
+      "same_country": 103,
+      "expected": 107.25310065038502,
+      "p": 1.0,
+      "interval": [
+        87.68694397638862,
+        129.3000875424724
+      ],
+      "p_holm": 1.0
+    },
+    "pool_from_both": [
+      4332829234.400531,
+      3916781613.9652085,
+      4805775252.45725
+    ]
+  },
+  "busiest": {
+    "uses": 25,
+    "uses_ever": 42,
+    "uses_outside": 1,
+    "first": "2024-09-23",
+    "last": "2024-11-18",
+    "countries": 1,
+    "in_template": 0,
+    "openings": 38,
+    "o1": 25,
+    "o1_in_group": 25
+  },
+  "neighbors": {
+    "near": [
+      {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+        "accept_language": "en-US,en;q=0.5",
+        "conversations": 3237,
+        "addresses": 3135,
+        "missing": 407,
+        "missing_share": [
+          0.12573370404695705,
+          0.11475375751697557,
+          0.1376009394851858
+        ]
+      },
+      {
+        "user_agent": "Mozilla/5.0",
+        "accept_language": null,
+        "conversations": 2387,
+        "addresses": 2387,
+        "missing": 336,
+        "missing_share": [
+          0.14076246334310852,
+          0.12738716445656315,
+          0.15529220669040036
+        ]
+      },
+      {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "accept_language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "conversations": 1022,
+        "addresses": 5,
+        "missing": 0,
+        "missing_share": [
+          0.0,
+          0.0,
+          0.003744827661502516
+        ]
+      },
+      {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "accept_language": "en-US,en;q=0.9",
+        "conversations": 404,
+        "addresses": 107,
+        "missing": 0,
+        "missing_share": [
+          0.0,
+          -8.673617379884035e-19,
+          0.009419343195985891
+        ]
+      },
+      {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+        "accept_language": "en-US,en;q=0.5",
+        "conversations": 253,
+        "addresses": 58,
+        "missing": 0,
+        "missing_share": [
+          0.0,
+          -8.673617379884035e-19,
+          0.014957078604089055
+        ]
+      }
+    ],
+    "alike": [
+      {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+        "accept_language": "en-US,en;q=0.5",
+        "conversations": 3237,
+        "addresses": 3135,
+        "missing": 407,
+        "first": "2024-10-18",
+        "last": "2024-11-28"
+      },
+      {
+        "user_agent": "Mozilla/5.0",
+        "accept_language": null,
+        "conversations": 2387,
+        "addresses": 2387,
+        "missing": 336,
+        "first": "2024-11-12",
+        "last": "2024-11-20"
+      }
+    ],
+    "rest": {
+      "conversations": 526535,
+      "addresses": 73548,
+      "missing": 1188
+    },
+    "most_hidden": 8608.665192392746
+  },
+  "countries": {
+    "distance": {
+      "other addresses": 0.47054857972500175,
+      "registered space": 0.025854412592651473,
+      "geolocated space": 0.02664946685340031,
+      "between the two maps": 0.04852079185268196
+    },
+    "special_share": {
+      "list_in_forged": 0.13800048828125,
+      "reserved_by_iana": 0.13800114393234253,
+      "registries_unassigned": 0.0034760404378175735,
+      "no_country_in_dbip": 0.13800078630447388
+    },
+    "top": [
+      {
+        "country": "United States",
+        "client": 0.41492863154210863,
+        "registered space": 0.4370736097388104,
+        "geolocated space": 0.3948429030142864,
+        "other addresses": 0.14098567760185657
+      },
+      {
+        "country": "China",
+        "client": 0.09356263554628705,
+        "registered space": 0.0930661005342087,
+        "geolocated space": 0.09507065091883894,
+        "other addresses": 0.011933043131977534
+      },
+      {
+        "country": "Japan",
+        "client": 0.05448439953610313,
+        "registered space": 0.05139165433959934,
+        "geolocated space": 0.05483516986423059,
+        "other addresses": 0.018359584197300303
+      },
+      {
+        "country": "United Kingdom",
+        "client": 0.03599215526455529,
+        "registered space": 0.03609468891275697,
+        "geolocated space": 0.035297760110550816,
+        "other addresses": 0.02161405050602145
+      },
+      {
+        "country": "Germany",
+        "client": 0.03549977615688259,
+        "registered space": 0.033823053374330454,
+        "geolocated space": 0.038495893957086136,
+        "other addresses": 0.03494775002403087
+      },
+      {
+        "country": "South Korea",
+        "client": 0.031471357549800356,
+        "registered space": 0.030510796386517578,
+        "geolocated space": 0.03138021592329512,
+        "other addresses": 0.00995564588110899
+      },
+      {
+        "country": "Brazil",
+        "client": 0.024412913664732246,
+        "registered space": 0.023630860558220633,
+        "geolocated space": 0.02352523104470304,
+        "other addresses": 0.024538950606264504
+      },
+      {
+        "country": "France",
+        "client": 0.022609291118011153,
+        "registered space": 0.02227414892521169,
+        "geolocated space": 0.023561589932790516,
+        "other addresses": 0.023206953846998887
+      },
+      {
+        "country": "India",
+        "client": 0.012900332621024892,
+        "registered space": 0.011303267461182785,
+        "geolocated space": 0.013729293060868637,
+        "other addresses": 0.08169122392650674
+      },
+      {
+        "country": "Russia",
+        "client": 0.012216304414519577,
+        "registered space": 0.012182941988029848,
+        "geolocated space": 0.012554769434312683,
+        "other addresses": 0.16829847712947832
+      }
+    ]
+  },
+  "consequences": {
+    "all": {
+      "with": {
+        "conversations": 3199860,
+        "addresses": 1833730,
+        "per_address": 1.7450006271370375,
+        "used_once": 0.9288739345487067,
+        "single_turn": 0.835428112479921,
+        "countries_by_conversations": [
+          {
+            "name": "United States",
+            "n": 944046
+          },
+          {
+            "name": "Russia",
+            "n": 262050
+          },
+          {
+            "name": "China",
+            "n": 253752
+          },
+          {
+            "name": null,
+            "n": 217369
+          },
+          {
+            "name": "Germany",
+            "n": 114837
+          },
+          {
+            "name": "United Kingdom",
+            "n": 103614
+          },
+          {
+            "name": "Japan",
+            "n": 98810
+          },
+          {
+            "name": "Vietnam",
+            "n": 75220
+          },
+          {
+            "name": "Hong Kong",
+            "n": 70225
+          },
+          {
+            "name": "India",
+            "n": 62804
+          },
+          {
+            "name": "France",
+            "n": 62309
+          },
+          {
+            "name": "South Korea",
+            "n": 61894
+          }
+        ],
+        "countries_by_addresses": [
+          {
+            "name": "United States",
+            "n": 583480
+          },
+          {
+            "name": null,
+            "n": 212946
+          },
+          {
+            "name": "China",
+            "n": 160422
+          },
+          {
+            "name": "Japan",
+            "n": 79519
+          },
+          {
+            "name": "Russia",
+            "n": 55747
+          },
+          {
+            "name": "Germany",
+            "n": 54583
+          },
+          {
+            "name": "United Kingdom",
+            "n": 53311
+          },
+          {
+            "name": "South Korea",
+            "n": 44201
+          },
+          {
+            "name": "Brazil",
+            "n": 37496
+          },
+          {
+            "name": "France",
+            "n": 37039
+          },
+          {
+            "name": "India",
+            "n": 33635
+          },
+          {
+            "name": "Canada",
+            "n": 29648
+          }
+        ],
+        "languages_by_conversations": [
+          {
+            "name": "English",
+            "n": 1679371
+          },
+          {
+            "name": "Russian",
+            "n": 363265
+          },
+          {
+            "name": "Chinese",
+            "n": 266258
+          },
+          {
+            "name": "French",
+            "n": 173167
+          },
+          {
+            "name": "Vietnamese",
+            "n": 127498
+          },
+          {
+            "name": "Yoruba",
+            "n": 91834
+          },
+          {
+            "name": "Arabic",
+            "n": 77487
+          },
+          {
+            "name": "Indonesian",
+            "n": 67037
+          },
+          {
+            "name": "Spanish",
+            "n": 60321
+          },
+          {
+            "name": "Portuguese",
+            "n": 58148
+          },
+          {
+            "name": "German",
+            "n": 25754
+          },
+          {
+            "name": "Persian",
+            "n": 23937
+          }
+        ],
+        "languages_by_addresses": [
+          {
+            "name": "English",
+            "n": 950594
+          },
+          {
+            "name": "Russian",
+            "n": 181601
+          },
+          {
+            "name": "Chinese",
+            "n": 162128
+          },
+          {
+            "name": "French",
+            "n": 138832
+          },
+          {
+            "name": "Yoruba",
+            "n": 90528
+          },
+          {
+            "name": "Arabic",
+            "n": 69281
+          },
+          {
+            "name": "Indonesian",
+            "n": 61579
+          },
+          {
+            "name": "Vietnamese",
+            "n": 39800
+          },
+          {
+            "name": "Portuguese",
+            "n": 37944
+          },
+          {
+            "name": "Spanish",
+            "n": 28680
+          },
+          {
+            "name": "Tagalog",
+            "n": 14480
+          },
+          {
+            "name": "Persian",
+            "n": 10857
+          }
+        ],
+        "yoruba": 91834
+      },
+      "without": {
+        "conversations": 1666350,
+        "addresses": 300772,
+        "per_address": 5.540243107736092,
+        "used_once": 0.5674830103866051,
+        "single_turn": 0.6839841569898281,
+        "countries_by_conversations": [
+          {
+            "name": "United States",
+            "n": 395622
+          },
+          {
+            "name": "Russia",
+            "n": 245906
+          },
+          {
+            "name": "China",
+            "n": 130087
+          },
+          {
+            "name": "Vietnam",
+            "n": 69129
+          },
+          {
+            "name": "Germany",
+            "n": 67911
+          },
+          {
+            "name": "Hong Kong",
+            "n": 63023
+          },
+          {
+            "name": "United Kingdom",
+            "n": 56057
+          },
+          {
+            "name": "India",
+            "n": 45726
+          },
+          {
+            "name": "France",
+            "n": 32433
+          },
+          {
+            "name": "Taiwan",
+            "n": 28534
+          },
+          {
+            "name": "Japan",
+            "n": 26802
+          },
+          {
+            "name": "Canada",
+            "n": 25598
+          }
+        ],
+        "countries_by_addresses": [
+          {
+            "name": "Russia",
+            "n": 39622
+          },
+          {
+            "name": "China",
+            "n": 36792
+          },
+          {
+            "name": "United States",
+            "n": 35168
+          },
+          {
+            "name": "India",
+            "n": 16584
+          },
+          {
+            "name": "Hong Kong",
+            "n": 10556
+          },
+          {
+            "name": "Iran",
+            "n": 8321
+          },
+          {
+            "name": "Egypt",
+            "n": 8276
+          },
+          {
+            "name": "Germany",
+            "n": 7672
+          },
+          {
+            "name": "Japan",
+            "n": 7525
+          },
+          {
+            "name": "France",
+            "n": 7169
+          },
+          {
+            "name": "United Kingdom",
+            "n": 5759
+          },
+          {
+            "name": "Brazil",
+            "n": 5266
+          }
+        ],
+        "languages_by_conversations": [
+          {
+            "name": "English",
+            "n": 896260
+          },
+          {
+            "name": "Russian",
+            "n": 224796
+          },
+          {
+            "name": "Chinese",
+            "n": 139420
+          },
+          {
+            "name": "Vietnamese",
+            "n": 90680
+          },
+          {
+            "name": "French",
+            "n": 45110
+          },
+          {
+            "name": "Spanish",
+            "n": 43462
+          },
+          {
+            "name": "Portuguese",
+            "n": 25092
+          },
+          {
+            "name": "German",
+            "n": 23343
+          },
+          {
+            "name": "Persian",
+            "n": 20340
+          },
+          {
+            "name": "Arabic",
+            "n": 16687
+          },
+          {
+            "name": "Korean",
+            "n": 14055
+          },
+          {
+            "name": "Turkish",
+            "n": 13857
+          }
+        ],
+        "languages_by_addresses": [
+          {
+            "name": "English",
+            "n": 167664
+          },
+          {
+            "name": "Russian",
+            "n": 43135
+          },
+          {
+            "name": "Chinese",
+            "n": 35291
+          },
+          {
+            "name": "Spanish",
+            "n": 11903
+          },
+          {
+            "name": "French",
+            "n": 10780
+          },
+          {
+            "name": "Arabic",
+            "n": 8481
+          },
+          {
+            "name": "Persian",
+            "n": 7260
+          },
+          {
+            "name": "Maori",
+            "n": 6261
+          },
+          {
+            "name": "Nolang",
+            "n": 5066
+          },
+          {
+            "name": "Portuguese",
+            "n": 4888
+          },
+          {
+            "name": "German",
+            "n": 4269
+          },
+          {
+            "name": "Sotho",
+            "n": 4052
+          }
+        ],
+        "yoruba": 2458
+      }
+    },
+    "since_october_2024": {
+      "with": {
+        "conversations": 2058089,
+        "addresses": 1604779,
+        "per_address": 1.2824750323876373,
+        "used_once": 0.9820205772882122,
+        "single_turn": 0.9378996729490319,
+        "countries_by_conversations": [
+          {
+            "name": "United States",
+            "n": 682394
+          },
+          {
+            "name": null,
+            "n": 212621
+          },
+          {
+            "name": "China",
+            "n": 125294
+          },
+          {
+            "name": "Russia",
+            "n": 109734
+          },
+          {
+            "name": "Japan",
+            "n": 74864
+          },
+          {
+            "name": "Germany",
+            "n": 73508
+          },
+          {
+            "name": "Vietnam",
+            "n": 65443
+          },
+          {
+            "name": "United Kingdom",
+            "n": 64782
+          },
+          {
+            "name": "South Korea",
+            "n": 49597
+          },
+          {
+            "name": "Brazil",
+            "n": 41026
+          },
+          {
+            "name": "France",
+            "n": 37802
+          },
+          {
+            "name": "India",
+            "n": 35571
+          }
+        ],
+        "countries_by_addresses": [
+          {
+            "name": "United States",
+            "n": 557931
+          },
+          {
+            "name": null,
+            "n": 212265
+          },
+          {
+            "name": "China",
+            "n": 124357
+          },
+          {
+            "name": "Japan",
+            "n": 73251
+          },
+          {
+            "name": "Germany",
+            "n": 49399
+          },
+          {
+            "name": "United Kingdom",
+            "n": 49083
+          },
+          {
+            "name": "South Korea",
+            "n": 42262
+          },
+          {
+            "name": "Brazil",
+            "n": 33983
+          },
+          {
+            "name": "France",
+            "n": 31533
+          },
+          {
+            "name": "Russia",
+            "n": 28370
+          },
+          {
+            "name": "Canada",
+            "n": 26485
+          },
+          {
+            "name": "India",
+            "n": 22976
+          }
+        ],
+        "languages_by_conversations": [
+          {
+            "name": "English",
+            "n": 1011613
+          },
+          {
+            "name": "Russian",
+            "n": 240781
+          },
+          {
+            "name": "French",
+            "n": 138481
+          },
+          {
+            "name": "Chinese",
+            "n": 135499
+          },
+          {
+            "name": "Vietnamese",
+            "n": 113671
+          },
+          {
+            "name": "Yoruba",
+            "n": 90666
+          },
+          {
+            "name": "Arabic",
+            "n": 63799
+          },
+          {
+            "name": "Indonesian",
+            "n": 61610
+          },
+          {
+            "name": "Portuguese",
+            "n": 43418
+          },
+          {
+            "name": "Spanish",
+            "n": 31163
+          },
+          {
+            "name": "Persian",
+            "n": 17928
+          },
+          {
+            "name": "Tagalog",
+            "n": 17540
+          }
+        ],
+        "languages_by_addresses": [
+          {
+            "name": "English",
+            "n": 817580
+          },
+          {
+            "name": "Russian",
+            "n": 154321
+          },
+          {
+            "name": "French",
+            "n": 131114
+          },
+          {
+            "name": "Chinese",
+            "n": 129662
+          },
+          {
+            "name": "Yoruba",
+            "n": 89771
+          },
+          {
+            "name": "Arabic",
+            "n": 62223
+          },
+          {
+            "name": "Indonesian",
+            "n": 60400
+          },
+          {
+            "name": "Vietnamese",
+            "n": 37669
+          },
+          {
+            "name": "Portuguese",
+            "n": 34653
+          },
+          {
+            "name": "Spanish",
+            "n": 20826
+          },
+          {
+            "name": "Tagalog",
+            "n": 13461
+          },
+          {
+            "name": "Persian",
+            "n": 8364
+          }
+        ],
+        "yoruba": 90666
+      },
+      "without": {
+        "conversations": 526535,
+        "addresses": 73548,
+        "per_address": 7.159066188067657,
+        "used_once": 0.6115869908087236,
+        "single_turn": 0.7572696971711282,
+        "countries_by_conversations": [
+          {
+            "name": "United States",
+            "n": 134638
+          },
+          {
+            "name": "Russia",
+            "n": 93607
+          },
+          {
+            "name": "Vietnam",
+            "n": 59367
+          },
+          {
+            "name": "Germany",
+            "n": 26644
+          },
+          {
+            "name": "India",
+            "n": 18541
+          },
+          {
+            "name": "United Kingdom",
+            "n": 17268
+          },
+          {
+            "name": "Taiwan",
+            "n": 11694
+          },
+          {
+            "name": "Spain",
+            "n": 10022
+          },
+          {
+            "name": "Ukraine",
+            "n": 9562
+          },
+          {
+            "name": "The Netherlands",
+            "n": 9477
+          },
+          {
+            "name": "Brazil",
+            "n": 8798
+          },
+          {
+            "name": "Iran",
+            "n": 8549
+          }
+        ],
+        "countries_by_addresses": [
+          {
+            "name": "Russia",
+            "n": 12256
+          },
+          {
+            "name": "United States",
+            "n": 10267
+          },
+          {
+            "name": "India",
+            "n": 5949
+          },
+          {
+            "name": "Iran",
+            "n": 4298
+          },
+          {
+            "name": "Germany",
+            "n": 2545
+          },
+          {
+            "name": "Brazil",
+            "n": 1787
+          },
+          {
+            "name": "France",
+            "n": 1690
+          },
+          {
+            "name": "United Kingdom",
+            "n": 1574
+          },
+          {
+            "name": "DR Congo",
+            "n": 1528
+          },
+          {
+            "name": "Spain",
+            "n": 1354
+          },
+          {
+            "name": "Japan",
+            "n": 1337
+          },
+          {
+            "name": "Türkiye",
+            "n": 1274
+          }
+        ],
+        "languages_by_conversations": [
+          {
+            "name": "English",
+            "n": 229702
+          },
+          {
+            "name": "Russian",
+            "n": 102552
+          },
+          {
+            "name": "Vietnamese",
+            "n": 76857
+          },
+          {
+            "name": "Spanish",
+            "n": 14437
+          },
+          {
+            "name": "Persian",
+            "n": 14331
+          },
+          {
+            "name": "French",
+            "n": 10469
+          },
+          {
+            "name": "Portuguese",
+            "n": 10372
+          },
+          {
+            "name": "Chinese",
+            "n": 8671
+          },
+          {
+            "name": "Korean",
+            "n": 6698
+          },
+          {
+            "name": "Turkish",
+            "n": 5024
+          },
+          {
+            "name": "Tagalog",
+            "n": 4619
+          },
+          {
+            "name": "Maori",
+            "n": 4184
+          }
+        ],
+        "languages_by_addresses": [
+          {
+            "name": "English",
+            "n": 35769
+          },
+          {
+            "name": "Russian",
+            "n": 16095
+          },
+          {
+            "name": "Persian",
+            "n": 4767
+          },
+          {
+            "name": "Spanish",
+            "n": 4100
+          },
+          {
+            "name": "French",
+            "n": 3106
+          },
+          {
+            "name": "Chinese",
+            "n": 2835
+          },
+          {
+            "name": "Maori",
+            "n": 2025
+          },
+          {
+            "name": "Portuguese",
+            "n": 1607
+          },
+          {
+            "name": "Arabic",
+            "n": 1424
+          },
+          {
+            "name": "Sotho",
+            "n": 1249
+          },
+          {
+            "name": "Nolang",
+            "n": 1149
+          },
+          {
+            "name": "German",
+            "n": 1082
+          }
+        ],
+        "yoruba": 1295
+      }
+    },
+    "months": {
+      "with": [
+        {
+          "month": "2023-04",
+          "conversations": 45806,
+          "addresses": 11613
+        },
+        {
+          "month": "2023-05",
+          "conversations": 96009,
+          "addresses": 24799
+        },
+        {
+          "month": "2023-06",
+          "conversations": 92618,
+          "addresses": 22645
+        },
+        {
+          "month": "2023-07",
+          "conversations": 71121,
+          "addresses": 19144
+        },
+        {
+          "month": "2023-08",
+          "conversations": 54885,
+          "addresses": 16801
+        },
+        {
+          "month": "2023-09",
+          "conversations": 45658,
+          "addresses": 15519
+        },
+        {
+          "month": "2023-10",
+          "conversations": 58961,
+          "addresses": 15402
+        },
+        {
+          "month": "2023-11",
+          "conversations": 71689,
+          "addresses": 24095
+        },
+        {
+          "month": "2023-12",
+          "conversations": 54369,
+          "addresses": 14606
+        },
+        {
+          "month": "2024-01",
+          "conversations": 28656,
+          "addresses": 6919
+        },
+        {
+          "month": "2024-02",
+          "conversations": 37275,
+          "addresses": 7752
+        },
+        {
+          "month": "2024-03",
+          "conversations": 61851,
+          "addresses": 13507
+        },
+        {
+          "month": "2024-04",
+          "conversations": 60623,
+          "addresses": 14178
+        },
+        {
+          "month": "2024-05",
+          "conversations": 68780,
+          "addresses": 15285
+        },
+        {
+          "month": "2024-06",
+          "conversations": 77216,
+          "addresses": 12225
+        },
+        {
+          "month": "2024-07",
+          "conversations": 53906,
+          "addresses": 10884
+        },
+        {
+          "month": "2024-08",
+          "conversations": 53699,
+          "addresses": 11213
+        },
+        {
+          "month": "2024-09",
+          "conversations": 108649,
+          "addresses": 27630
+        },
+        {
+          "month": "2024-10",
+          "conversations": 443691,
+          "addresses": 344697
+        },
+        {
+          "month": "2024-11",
+          "conversations": 429722,
+          "addresses": 342007
+        },
+        {
+          "month": "2024-12",
+          "conversations": 137761,
+          "addresses": 51338
+        },
+        {
+          "month": "2025-01",
+          "conversations": 74817,
+          "addresses": 45331
+        },
+        {
+          "month": "2025-02",
+          "conversations": 235807,
+          "addresses": 181293
+        },
+        {
+          "month": "2025-03",
+          "conversations": 67439,
+          "addresses": 45622
+        },
+        {
+          "month": "2025-04",
+          "conversations": 245659,
+          "addresses": 227843
+        },
+        {
+          "month": "2025-05",
+          "conversations": 296284,
+          "addresses": 274062
+        },
+        {
+          "month": "2025-06",
+          "conversations": 79558,
+          "addresses": 70955
+        },
+        {
+          "month": "2025-07",
+          "conversations": 47351,
+          "addresses": 32322
+        }
+      ],
+      "without": [
+        {
+          "month": "2023-04",
+          "conversations": 45806,
+          "addresses": 11613
+        },
+        {
+          "month": "2023-05",
+          "conversations": 96009,
+          "addresses": 24799
+        },
+        {
+          "month": "2023-06",
+          "conversations": 92618,
+          "addresses": 22645
+        },
+        {
+          "month": "2023-07",
+          "conversations": 71121,
+          "addresses": 19144
+        },
+        {
+          "month": "2023-08",
+          "conversations": 54885,
+          "addresses": 16801
+        },
+        {
+          "month": "2023-09",
+          "conversations": 45658,
+          "addresses": 15519
+        },
+        {
+          "month": "2023-10",
+          "conversations": 58961,
+          "addresses": 15402
+        },
+        {
+          "month": "2023-11",
+          "conversations": 71689,
+          "addresses": 24095
+        },
+        {
+          "month": "2023-12",
+          "conversations": 54369,
+          "addresses": 14606
+        },
+        {
+          "month": "2024-01",
+          "conversations": 28656,
+          "addresses": 6919
+        },
+        {
+          "month": "2024-02",
+          "conversations": 37275,
+          "addresses": 7752
+        },
+        {
+          "month": "2024-03",
+          "conversations": 61851,
+          "addresses": 13507
+        },
+        {
+          "month": "2024-04",
+          "conversations": 60623,
+          "addresses": 14178
+        },
+        {
+          "month": "2024-05",
+          "conversations": 68780,
+          "addresses": 15285
+        },
+        {
+          "month": "2024-06",
+          "conversations": 77216,
+          "addresses": 12225
+        },
+        {
+          "month": "2024-07",
+          "conversations": 53906,
+          "addresses": 10884
+        },
+        {
+          "month": "2024-08",
+          "conversations": 53698,
+          "addresses": 11213
+        },
+        {
+          "month": "2024-09",
+          "conversations": 106694,
+          "addresses": 25823
+        },
+        {
+          "month": "2024-10",
+          "conversations": 121329,
+          "addresses": 22375
+        },
+        {
+          "month": "2024-11",
+          "conversations": 106265,
+          "addresses": 18564
+        },
+        {
+          "month": "2024-12",
+          "conversations": 96380,
+          "addresses": 9959
+        },
+        {
+          "month": "2025-01",
+          "conversations": 33236,
+          "addresses": 3750
+        },
+        {
+          "month": "2025-02",
+          "conversations": 59996,
+          "addresses": 5487
+        },
+        {
+          "month": "2025-03",
+          "conversations": 27523,
+          "addresses": 5707
+        },
+        {
+          "month": "2025-04",
+          "conversations": 23699,
+          "addresses": 5892
+        },
+        {
+          "month": "2025-05",
+          "conversations": 27431,
+          "addresses": 5216
+        },
+        {
+          "month": "2025-06",
+          "conversations": 11853,
+          "addresses": 3252
+        },
+        {
+          "month": "2025-07",
+          "conversations": 18823,
+          "addresses": 3794
+        }
+      ]
+    },
+    "published_filter": {
+      "conversations": 2522917,
+      "addresses": 1830643,
+      "client": 1533419,
+      "client_before": 1533510
+    }
+  },
+  "mixture": {
+    "most_real_if_unassigned_space_has_no_country": 0.0278965471678129,
+    "most_real_by_country": 0.0030036219861473814,
+    "most_real_by_repeats": {
+      "1000000": 0.004906717951410378,
+      "10000000": 0.01725125099467812,
+      "70000000": 0.05797092738373213,
+      "1000000000": 0.4198297951821471
+    }
+  },
+  "generators": {
+    "0-255": 0.13800048828125,
+    "1-255": 0.13462514417531718,
+    "1-254": 0.1312232624465249,
+    "0-254": 0.13462514417531718
+  },
+  "tests": {
+    "number": 99,
+    "below_0.05": 3,
+    "below_0.05_after_holm": 0
+  },
+  "reference": {
+    "nro": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/20241101/nro-delegated-stats",
+    "dbip": "https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz",
+    "names": "https://download.geonames.org/export/dump/countryInfo.txt"
+  }
+}

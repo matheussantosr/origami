@@ -1,0 +1,14 @@
+{
+  "conversations": 837987,
+  "addresses": 178724,
+  "first": "2023-04-09",
+  "last": "2024-04-29",
+  "no_country": 0.0012649360908940114,
+  "matches": 0,
+  "addresses_in_both": 174123,
+  "header_pairs_alike": 0,
+  "source": {
+    "dataset": "allenai/WildChat-1M",
+    "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1"
+  }
+}

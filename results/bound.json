@@ -1,0 +1,118 @@
+{
+  "conversations": 1531554,
+  "drop_in_log_likelihood": 1.3530125,
+  "observed": [
+    {
+      "generator": "0-255, 0-255",
+      "real_mix": "addresses",
+      "best": 0.0,
+      "upper": 0.00029
+    },
+    {
+      "generator": "0-255, 0-255",
+      "real_mix": "conversations",
+      "best": 0.00055,
+      "upper": 0.00104
+    },
+    {
+      "generator": "1-255, 0-255",
+      "real_mix": "addresses",
+      "best": 0.0,
+      "upper": 0.00015
+    },
+    {
+      "generator": "1-255, 0-255",
+      "real_mix": "conversations",
+      "best": 4e-05,
+      "upper": 0.00052
+    },
+    {
+      "generator": "0-254, 0-254",
+      "real_mix": "addresses",
+      "best": 0.0,
+      "upper": 0.0002
+    },
+    {
+      "generator": "0-254, 0-254",
+      "real_mix": "conversations",
+      "best": 0.00027,
+      "upper": 0.00075
+    }
+  ],
+  "planted": [
+    {
+      "real": 0.0001,
+      "covered": 0.997,
+      "median_best": 0.00011,
+      "median_upper": 0.00045
+    },
+    {
+      "real": 0.0003,
+      "covered": 0.941,
+      "median_best": 0.0003,
+      "median_upper": 0.000645
+    },
+    {
+      "real": 0.001,
+      "covered": 0.943,
+      "median_best": 0.00101,
+      "median_upper": 0.00138
+    },
+    {
+      "real": 0.005,
+      "covered": 0.957,
+      "median_best": 0.005,
+      "median_upper": 0.00546
+    },
+    {
+      "real": 0.02,
+      "covered": 0.953,
+      "median_best": 0.02,
+      "median_upper": 0.02059
+    }
+  ],
+  "planted_one_country": [
+    {
+      "country": "United States",
+      "real": 0.01,
+      "median_best": 0.0,
+      "median_upper": 0.00012,
+      "covered": 0.0
+    },
+    {
+      "country": "China",
+      "real": 0.01,
+      "median_best": 0.0,
+      "median_upper": 9e-05,
+      "covered": 0.0
+    },
+    {
+      "country": "Brazil",
+      "real": 0.01,
+      "median_best": 7e-05,
+      "median_upper": 0.00041,
+      "covered": 0.0
+    },
+    {
+      "country": "Russia",
+      "real": 0.01,
+      "median_best": 0.0232,
+      "median_upper": 0.02384,
+      "covered": 1.0
+    },
+    {
+      "country": "India",
+      "real": 0.01,
+      "median_best": 0.00808,
+      "median_upper": 0.00868,
+      "covered": 0.0
+    },
+    {
+      "country": "(no country)",
+      "real": 0.01,
+      "median_best": 0.0,
+      "median_upper": 8.5e-05,
+      "covered": 0.0
+    }
+  ]
+}
