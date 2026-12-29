@@ -2,7 +2,7 @@ data/
 .venv/
 __pycache__/
 *.parquet
-/docs/email-to-authors.md
+/docs/email-to-*.md
 *.duckdb
 *.duckdb.wal
 .env

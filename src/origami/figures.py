@@ -1,4 +1,4 @@
-"""Draw the two figures of the README from results/forged.json, for light and dark pages."""
+"""Draw the two figures of the README, for light and dark pages, and write the points of the paper's figure."""
 
 import json
 from datetime import date
@@ -47,7 +47,7 @@ def months(result: dict, theme: dict) -> str:
     data = result["months"]
     step, ceiling = (right - left) / len(data), 350_000
     parts = [text(24, 34, title, theme["ink"], 20, weight=600)]
-    parts += legend(64, theme, ("Addresses of the client", "All other addresses, per month"))
+    parts += legend(64, theme, ("Addresses with this header pair", "All other addresses, per month"))
     for value in range(0, ceiling + 1, 100_000):
         y = bottom - (bottom - top) * value / ceiling
         parts.append(f'<path d="M{left} {y:.1f}H{right}" stroke="{theme["grid"]}"/>')
@@ -66,7 +66,7 @@ def months(result: dict, theme: dict) -> str:
 
 
 def defenses(result: dict, theme: dict) -> str:
-    title = "Per-address limits rarely flag the client"
+    title = "Per-address limits rarely flag the group"
     shown = [
         ("5+ from one address in a day", "5+ prior requests from one address in 24h"),
         ("20+ from one address in a day", "20+ prior requests from one address in 24h"),
@@ -76,7 +76,7 @@ def defenses(result: dict, theme: dict) -> str:
     rules = {rule["rule"]: rule for rule in result["rules"]}
     left, full = 350, WIDTH - 350 - 90
     parts = [text(24, 34, title, theme["ink"], 20, weight=600)]
-    parts += legend(64, theme, ("Flagged from the client", "Flagged from other browsers"))
+    parts += legend(64, theme, ("Flagged with this header pair", "Flagged from other browsers"))
     for i, (key, name) in enumerate(shown):
         y = 92 + i * 62
         parts.append(text(left - 14, y + 23, name, theme["ink"], 14, "end"))
@@ -88,11 +88,23 @@ def defenses(result: dict, theme: dict) -> str:
     return page(352, title, theme, parts)
 
 
+def points(rows: list[dict], columns: tuple[str, ...]) -> str:
+    """A plain table for pgfplots."""
+    return "\n".join([" ".join(columns), *(" ".join(str(row[c]) for c in columns) for row in rows)]) + "\n"
+
+
 def main() -> None:
     result = json.loads(Path("results/forged.json").read_text())
     for name, theme in THEMES.items():
         Path(f"docs/images/months-{name}.svg").write_text(months(result, theme))
         Path(f"docs/images/defenses-{name}.svg").write_text(defenses(result, theme))
+    folder = Path("paper/figures")
+    folder.mkdir(parents=True, exist_ok=True)
+    months_by_number = [{"i": i, **month} for i, month in enumerate(result["months"])]
+    (folder / "months.dat").write_text(points(months_by_number, ("i", "signature_addresses", "rest_addresses")))
+    countries = json.loads(Path("results/geolite.json").read_text())["countries"]
+    placed = [{k: 100 * v for k, v in c.items() if k != "country"} for c in countries if c["country"] != "(no country)"]
+    (folder / "countries.dat").write_text(points(placed, ("expected", "observed", "others")))
 
 
 if __name__ == "__main__":
