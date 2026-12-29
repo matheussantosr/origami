@@ -1,0 +1,12 @@
+{
+  "limit": 0.3,
+  "ordinary_days": 508,
+  "ordinary_highest": 0.20930232558139536,
+  "ordinary_alarms": 0,
+  "first_alarm": "2024-10-03",
+  "first_share": 0.4663590926566705,
+  "days_after": 301,
+  "alarms_after": 218,
+  "alarms_from_other_pairs": 0,
+  "group_conversations_after_first_alarm": 0.9974731172277976
+}
